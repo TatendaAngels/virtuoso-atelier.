@@ -1,0 +1,446 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Virtuoso Atelier | Premium Pencil Drawings & HD Metal Prints</title>
+    <meta name="description" content="Premium gallery of pencil drawings and HD metal prints. Custom artworks, worldwide shipping.">
+    
+    <!-- Open Graph / Social Media Meta Tags -->
+    <meta property="og:title" content="Virtuoso Atelier">
+    <meta property="og:description" content="Premium Pencil Drawings & HD Metal Prints">
+    <meta property="og:type" content="website">
+    <meta property="og:url" content="https://virtuoso-atelier.com">
+    <meta property="og:image" content="assets/images/logo.png.jpeg">
+    
+    <!-- Favicon -->
+    <link rel="icon" type="image/x-icon" href="assets/images/logo.jpeg">
+    
+    <!-- Fonts -->
+    <link rel="preconnect" href="https://fonts.googleapis.com">
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+    <link href="https://fonts.googleapis.com/css2?family=Cinzel:wght@400;700&family=Inter:wght@300;400;500;600&display=swap" rel="stylesheet">
+    
+    <!-- Font Awesome Icons -->
+    <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.4.0/css/all.min.css">
+    
+    <!-- CSS -->
+    <link rel="stylesheet" href="style.css">
+</head>
+<body>
+    <!-- Navigation -->
+    <nav class="navbar">
+        <div class="container nav-container">
+            <a href="#" class="logo">
+                <img src="assets/images/logo.jpeg" alt="Virtuoso Atelier Logo">
+            </a>
+            
+            <button class="menu-toggle" aria-label="Toggle menu">
+                <span></span>
+                <span></span>
+                <span></span>
+            </button>
+            
+            <ul class="nav-menu">
+                <li><a href="#home">Home</a></li>
+                <li><a href="#drawings">Premium Drawings</a></li>
+                <li><a href="#prints">Metal Prints</a></li>
+                <li><a href="#pricing">Pricing</a></li>
+                <li><a href="#gallery">Client Gallery</a></li>
+                <li><a href="#contact">Contact</a></li>
+                <li class="inquiry-cart">
+                    <a href="#inquiry-summary">
+                        <i class="fas fa-shopping-cart"></i>
+                        <span class="cart-count">0</span>
+                    </a>
+                </li>
+            </ul>
+        </div>
+    </nav>
+
+    <!-- Hero Section -->
+    <section id="home" class="hero">
+        <div class="hero-overlay"></div>
+        <div class="container hero-content">
+            <h1 class="hero-title">Virtuoso Atelier</h1>
+            <p class="hero-tagline">Premium Pencil Drawings & HD Metal Prints</p>
+            <a href="#drawings" class="btn btn-primary">View Collection</a>
+            <a href="#contact" class="btn btn-primary">Commission Artwork</a>
+        </div>
+        <div class="scroll-indicator">
+            <i class="fas fa-chevron-down"></i>
+        </div>
+    </section>
+
+    <!-- Premium Pencil Drawings Section -->
+    <section id="drawings" class="section drawings-section">
+        <div class="container">
+            <h2 class="section-title">Premium Pencil Drawings</h2>
+            <p class="section-subtitle">Handcrafted artworks available in sizes A0 to A4</p>
+            
+            <!-- Filter Buttons -->
+            <div class="filter-buttons">
+                <button class="filter-btn active" data-filter="all">All Sizes</button>
+                <button class="filter-btn" data-filter="A0">A0</button>
+                <button class="filter-btn" data-filter="A1">A1</button>
+                <button class="filter-btn" data-filter="A2">A2</button>
+                <button class="filter-btn" data-filter="A3">A3</button>
+                <button class="filter-btn" data-filter="A4">A4</button>
+            </div>
+            
+            <!-- Artworks Grid -->
+            <div class="artworks-grid" id="pencil-grid">
+                <!-- Artworks will be loaded via JavaScript -->
+            </div>
+        </div>
+    </section>
+
+    <!-- Metal Prints Section -->
+    <section id="prints" class="section prints-section">
+        <div class="container">
+            <h2 class="section-title">High HD Metal Prints</h2>
+            <p class="section-subtitle">Vibrant, durable prints on premium metal surfaces</p>
+            <div class="coming-soon-banner">
+                <span class="coming-soon-tag">COMING SOON</span>
+                <p>All sizes (A0-A4) available soon. Pre-orders opening shortly.</p>
+            </div>
+            
+            <div class="artworks-grid" id="metal-grid">
+                <!-- Metal prints will be loaded via JavaScript -->
+            </div>
+        </div>
+    </section>
+
+    <!-- Pricing Catalog -->
+    <section id="pricing" class="section pricing-section">
+        <div class="container">
+            <h2 class="section-title">Pricing Catalog</h2>
+            
+            <div class="pricing-container">
+                <!-- Pencil Drawings Pricing -->
+                <div class="pricing-card">
+                    <h3 class="pricing-card-title">Pencil Drawings</h3>
+                    <div class="pricing-table">
+                        <table>
+                            <thead>
+                                <tr>
+                                    <th>Size</th>
+                                    <th>Dimensions</th>
+                                    <th>Price</th>
+                                </tr>
+                            </thead>
+                            <tbody>
+                                <tr>
+                                    <td>A0</td>
+                                    <td>841 × 1189 mm</td>
+                                    <td>$620</td>
+                                </tr>
+                                <tr>
+                                    <td>A1</td>
+                                    <td>594 × 841 mm</td>
+                                    <td>$420</td>
+                                </tr>
+                                <tr>
+                                    <td>A2</td>
+                                    <td>420 × 594 mm</td>
+                                    <td>$260</td>
+                                </tr>
+                                <tr>
+                                    <td>A3</td>
+                                    <td>297 × 420 mm</td>
+                                    <td>$130</td>
+                                </tr>
+                                <tr>
+                                    <td>A4</td>
+                                    <td>210 × 297 mm</td>
+                                    <td>$50</td>
+                                </tr>
+                            </tbody>
+                        </table>
+                    </div>
+                    <a href="#contact" class="btn btn-primary">Request Custom Quote</a>
+                </div>
+                
+                <!-- Metal Prints Pricing -->
+                <div class="pricing-card">
+                    <h3 class="pricing-card-title">Metal Prints</h3>
+                    <div class="coming-soon-placeholder">
+                        <div class="placeholder-icon">
+                            <i class="fas fa-clock"></i>
+                        </div>
+                        <h4>Pricing Available Soon</h4>
+                        <p>Metal print pricing will be announced when available. Contact us for pre-order inquiries.</p>
+                    </div>
+                    <a href="#contact" class="btn btn-secondary">Pre-order Inquiry</a>
+                </div>
+            </div>
+            
+            <div class="size-guide">
+                <h3>Size Comparison Guide</h3>
+                <div class="size-visual">
+                    <div class="size-bar size-a0" data-size="A0">A0</div>
+                    <div class="size-bar size-a1" data-size="A1">A1</div>
+                    <div class="size-bar size-a2" data-size="A2">A2</div>
+                    <div class="size-bar size-a3" data-size="A3">A3</div>
+                    <div class="size-bar size-a4" data-size="A4">A4</div>
+                </div>
+                <p class="size-note">Hover over sizes to compare dimensions</p>
+            </div>
+            
+            <div class="download-price">
+                <a href="#" class="btn-download">
+                    <i class="fas fa-download"></i> Download Full Price List (PDF)
+                </a>
+            </div>
+        </div>
+    </section>
+
+    <!-- Client Testimonials -->
+    <section id="gallery" class="section gallery-section">
+        <div class="container">
+            <h2 class="section-title">Happy Clients Gallery</h2>
+            
+            <div class="testimonial-slider">
+                <div class="slider-container">
+                    <div class="slider-track">
+                        <!-- Testimonials will be loaded via JavaScript -->
+                    </div>
+                </div>
+                <button class="slider-btn prev-btn" aria-label="Previous testimonial">
+                    <i class="fas fa-chevron-left"></i>
+                </button>
+                <button class="slider-btn next-btn" aria-label="Next testimonial">
+                    <i class="fas fa-chevron-right"></i>
+                </button>
+                <div class="slider-dots">
+                    <!-- Dots will be generated via JavaScript -->
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- Contact Section -->
+    <section id="contact" class="section contact-section">
+        <div class="container">
+            <h2 class="section-title">Contact Virtuoso Atelier</h2>
+            
+            <div class="contact-container">
+                <!-- Contact Form -->
+                <div class="contact-form-container">
+                    <form id="contact-form" class="contact-form">
+                        <div class="form-group">
+                            <label for="name">Full Name *</label>
+                            <input type="text" id="name" name="name" required>
+                            <div class="error-message" id="name-error"></div>
+                        </div>
+                        
+                        <div class="form-group">
+                            <label for="email">Email Address *</label>
+                            <input type="email" id="email" name="email" required>
+                            <div class="error-message" id="email-error"></div>
+                        </div>
+                        
+                        <div class="form-group">
+                            <label for="subject">Subject</label>
+                            <input type="text" id="subject" name="subject">
+                        </div>
+                        
+                        <div class="form-group">
+                            <label for="message">Your Message *</label>
+                            <textarea id="message" name="message" rows="5" required></textarea>
+                            <div class="error-message" id="message-error"></div>
+                        </div>
+                        
+                        <div class="form-group checkbox-group">
+                            <input type="checkbox" id="newsletter" name="newsletter">
+                            <label for="newsletter">Subscribe to newsletter for new collections</label>
+                        </div>
+                        
+                        <button type="submit" class="btn btn-primary">Send Message</button>
+                        <div id="form-message"></div>
+                    </form>
+                </div>
+                
+                <!-- Contact Info -->
+                <div class="contact-info">
+                    <h3>Direct Contact</h3>
+                    
+                    <div class="contact-item">
+                        <div class="contact-icon">
+                            <i class="fas fa-envelope"></i>
+                        </div>
+                        <div class="contact-details">
+                            <h4>Email</h4>
+                            <a href="mailto:gumbochumatatenda1@gmail.com">gumbochumatatenda1@gmail.com</a>
+                        </div>
+                    </div>
+                    
+                    <div class="contact-item">
+                        <div class="contact-icon">
+                            <i class="fab fa-whatsapp"></i>
+                        </div>
+                        <div class="contact-details">
+                            <h4>Phone / WhatsApp</h4>
+                            <a href="tel:+263778337688">+263 778 337 688</a>
+                            <br>
+                            <a href="https://wa.me/263778337688" class="whatsapp-link">
+                                <i class="fab fa-whatsapp"></i> Chat on WhatsApp
+                            </a>
+                        </div>
+                    </div>
+                    
+                    <div class="contact-item">
+                        <div class="contact-icon">
+                            <i class="fab fa-instagram"></i>
+                        </div>
+                        <div class="contact-details">
+                            <h4>Instagram</h4>
+                            <a href="https://instagram.com/virtuoso_atelier" target="_blank">@virtuoso_atelier</a>
+                            <p>Follow for latest artworks and updates</p>
+                        </div>
+                    </div>
+                    
+                    <div class="business-hours">
+                        <h4>Business Hours</h4>
+                        <p>Monday - Friday: 9:00 AM - 6:00 PM</p>
+                        <p>Saturday: 10:00 AM - 4:00 PM</p>
+                        <p>Sunday: Closed</p>
+                    </div>
+                    
+                    <div class="shipping-info">
+                        <h4>Shipping</h4>
+                        <p><i class="fas fa-globe"></i> Worldwide shipping available</p>
+                        <p><i class="fas fa-certificate"></i> Certificate of Authenticity included</p>
+                    </div>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- Inquiry Summary Modal -->
+    <div class="modal" id="inquiry-modal">
+        <div class="modal-content">
+            <button class="modal-close" aria-label="Close modal">&times;</button>
+            <h2 class="modal-title">Your Inquiry Summary</h2>
+            
+            <div class="inquiry-items" id="inquiry-items">
+                <!-- Items will be populated via JavaScript -->
+                <p class="empty-cart-message">Your inquiry cart is empty</p>
+            </div>
+            
+            <div class="inquiry-total">
+                <h3>Total Estimated: $<span id="inquiry-total">0</span></h3>
+                <p class="note">* Final pricing may vary based on customization</p>
+            </div>
+            
+            <div class="modal-actions">
+                <button class="btn btn-secondary" id="clear-inquiry">Clear All</button>
+                <button class="btn btn-primary" id="send-inquiry">Send Inquiry via Email</button>
+            </div>
+        </div>
+    </div>
+
+    <!-- Lightbox Gallery -->
+    <div class="lightbox" id="lightbox">
+        <button class="lightbox-close" aria-label="Close lightbox">&times;</button>
+        <button class="lightbox-nav prev" aria-label="Previous image">
+            <i class="fas fa-chevron-left"></i>
+        </button>
+        <button class="lightbox-nav next" aria-label="Next image">
+            <i class="fas fa-chevron-right"></i>
+        </button>
+        <div class="lightbox-content">
+            <img src="" alt="" id="lightbox-image">
+            <div class="lightbox-info">
+                <h3 id="lightbox-title"></h3>
+                <p id="lightbox-size"></p>
+                <p id="lightbox-price"></p>
+            </div>
+        </div>
+    </div>
+
+    <!-- Footer -->
+    <footer class="footer">
+        <div class="container">
+            <div class="footer-grid">
+                <div class="footer-col">
+                    <div class="footer-logo">
+                        <img src="assets/images/logo.jpeg" alt="Virtuoso Atelier">
+                        <h3>Virtuoso Atelier</h3>
+                    </div>
+                    <p class="footer-description">
+                        Creating premium pencil drawings and HD metal prints for art enthusiasts worldwide.
+                    </p>
+                    <div class="social-links">
+                        <a href="https://instagram.com/virtuoso_atelier" target="_blank" aria-label="Instagram">
+                            <i class="fab fa-instagram"></i>
+                        </a>
+                        <a href="https://wa.me/263778337688" target="_blank" aria-label="WhatsApp">
+                            <i class="fab fa-whatsapp"></i>
+                        </a>
+                        <a href="mailto:gumbochumatatenda1@gmail.com" aria-label="Email">
+                            <i class="fas fa-envelope"></i>
+                        </a>
+                        <a href="https://facebook.com/virtuoso atelier" aria-label="Facebook">
+                            <i class="fab fa-facebook-f"></i>
+                        </a>
+                    </div>
+                </div>
+                
+                <div class="footer-col">
+                    <h4>Quick Links</h4>
+                    <ul class="footer-links">
+                        <li><a href="#home">Home</a></li>
+                        <li><a href="#drawings">Premium Drawings</a></li>
+                        <li><a href="#prints">Metal Prints</a></li>
+                        <li><a href="#pricing">Pricing</a></li>
+                        <li><a href="#gallery">Client Gallery</a></li>
+                        <li><a href="#contact">Contact</a></li>
+                    </ul>
+                </div>
+                
+                <div class="footer-col">
+                    <h4>Services</h4>
+                    <ul class="footer-links">
+                        <li><a href="#">Custom Commissions</a></li>
+                        <li><a href="#">Artwork Restoration</a></li>
+                        <li><a href="#">Framing Services</a></li>
+                        <li><a href="#">Corporate Art</a></li>
+                        <li><a href="#">Shipping & Delivery</a></li>
+                    </ul>
+                </div>
+                
+                <div class="footer-col">
+                    <h4>Newsletter</h4>
+                    <p>Subscribe for new collections and exclusive offers</p>
+                    <form class="newsletter-form">
+                        <input type="email" placeholder="Your email address" required>
+                        <button type="submit" class="btn-newsletter">
+                            <i class="fas fa-paper-plane"></i>
+                        </button>
+                    </form>
+                    <p class="privacy-note">
+                        We respect your privacy. Unsubscribe at any time.
+                    </p>
+                </div>
+            </div>
+            
+            <div class="footer-bottom">
+                <p>&copy; <span id="current-year"></span> Virtuoso Atelier. All rights reserved.</p>
+                <div class="footer-legal">
+                    <a href="#">Privacy Policy</a>
+                    <a href="#">Terms of Service</a>
+                </div>
+            </div>
+        </div>
+    </footer>
+
+    <!-- Floating WhatsApp Button -->
+    <a href="https://wa.me/263778337688" class="whatsapp-float" target="_blank" aria-label="Chat on WhatsApp">
+        <i class="fab fa-whatsapp"></i>
+    </a>
+
+    <!-- JavaScript -->
+    <script src="script.js"></script>
+</body>
+</html>
